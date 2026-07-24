@@ -5,4 +5,5 @@ An improved version, of the original Dreame breakout adapter, relaid out with si
 
 # Fastboot Breakout
 [<img src="./pcbs/fastboot_breakout/img/pcb.JPG" width=750>](./pcbs/fastboot_breakout/img/pcb.JPG)
+
 A Fastboot only capable breakout board using a USB-C connector.
